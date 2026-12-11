@@ -2,7 +2,7 @@
 
 I contribute fixes to open source JavaScript and TypeScript tooling.
 
-### Merged pull requests
+### Projects I've contributed to
 
-- **[Nitro](https://github.com/nitrojs/nitro)**: [chain service source maps into the server build](https://github.com/nitrojs/nitro/pull/5263)
-- **[Knip](https://github.com/webpro-nl/knip)**: [add Nx executors and generators as production entries](https://github.com/webpro-nl/knip/pull/2574)
+- **[Nitro](https://github.com/nitrojs/nitro)**: [merged pull requests](https://github.com/nitrojs/nitro/pulls?q=is%3Apr+is%3Amerged+author%3Akemalmuderrisoglu)
+- **[Knip](https://github.com/webpro-nl/knip)**: [merged pull requests](https://github.com/webpro-nl/knip/pulls?q=is%3Apr+is%3Amerged+author%3Akemalmuderrisoglu)
